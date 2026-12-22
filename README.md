@@ -1,5 +1,7 @@
 # 南信大软件质量复习手册
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 《软件质量保证与测试》非官方复习资料，按 2026 年课程整理。每年的考试范围和时间请以当年任课老师的通知为准。
 
 **[下载完整离线包](https://github.com/jigexiadechoudan/NUIST-Software-Quality-Review/archive/refs/heads/main.zip)**
